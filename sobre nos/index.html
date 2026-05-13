@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guia Inteligente FGTS e Consignado | Credibilita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #111111 0%, #050505 45%, #000000 100%);
+      color: #fff;
+      overflow-x: hidden;
+      letter-spacing: 0.2px;
+    }
+
+    header {
+      background: linear-gradient(135deg, #000000, #111111);
+      padding: 20px 8%;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+      border-bottom: 1px solid rgba(255, 215, 0, 0.2);
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+    }
+
+    .logo img {
+      width: 75px;
+      height: 75px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 0 25px rgba(255,215,0,0.4);
+    }
+
+    .logo h1 {
+      color: #d4a017;
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+
+    .menu a {
+      color: white;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .menu a:hover {
+      color: #d4a017;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 80px 8%;
+      background: radial-gradient(circle at top, rgba(212,160,23,0.25), transparent 50%), #050505;
+    }
+
+    .hero-content {
+      background: rgba(255,255,255,0.02);
+      border: 1px solid rgba(255,215,0,0.12);
+      padding: 60px;
+      border-radius: 35px;
+      backdrop-filter: blur(12px);
+      max-width: 900px;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      line-height: 1.1;
+      margin-bottom: 25px;
+      font-weight: 800;
+    }
+
+    .hero span {
+      color: #d4a017;
+    }
+
+    .hero p {
+      font-size: 1rem;
+      color: #ccc;
+      margin-bottom: 35px;
+      line-height: 1.8;
+    }
+
+    .btn {
+      font-size: 0.95rem;
+      letter-spacing: 1px;
+      display: inline-block;
+      padding: 15px 35px;
+      background: linear-gradient(135deg, #d4a017, #f7d774);
+      color: black;
+      text-decoration: none;
+      border-radius: 50px;
+      font-weight: 700;
+      transition: 0.3s;
+      box-shadow: 0 0 20px rgba(255,215,0,0.4);
+    }
+
+    .btn:hover {
+      transform: translateY(-5px);
+    }
+
+    section {
+      padding: 90px 8%;
+    }
+
+    .title {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .title h3 {
+      font-size: 2rem;
+      color: #d4a017;
+      margin-bottom: 15px;
+    }
+
+    .title p {
+      color: #bbb;
+      max-width: 800px;
+      margin: auto;
+      line-height: 1.8;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      backdrop-filter: blur(10px);
+      background: linear-gradient(180deg, rgba(20,20,20,0.95), rgba(8,8,8,0.95));
+      background: #0d0d0d;
+      padding: 35px;
+      border-radius: 25px;
+      border: 1px solid rgba(255,215,0,0.15);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      border-color: #d4a017;
+      box-shadow: 0 0 25px rgba(255,215,0,0.15);
+    }
+
+    .card h4 {
+      color: #d4a017;
+      margin-bottom: 15px;
+      font-size: 1.4rem;
+    }
+
+    .card p {
+      color: #ccc;
+      line-height: 1.8;
+    }
+
+    .comparison {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 30px;
+      margin-top: 50px;
+    }
+
+    .box {
+      padding: 40px;
+      border-radius: 25px;
+      background: linear-gradient(180deg, #101010, #060606);
+      border: 1px solid rgba(255,215,0,0.2);
+    }
+
+    .box h4 {
+      font-size: 2rem;
+      color: #d4a017;
+      margin-bottom: 20px;
+    }
+
+    .box ul {
+      list-style: none;
+    }
+
+    .box ul li {
+      margin-bottom: 18px;
+      color: #ddd;
+      line-height: 1.7;
+      position: relative;
+      padding-left: 25px;
+    }
+
+    .box ul li::before {
+      content: '✔';
+      position: absolute;
+      left: 0;
+      color: #d4a017;
+    }
+
+    .timeline {
+      margin-top: 50px;
+      display: grid;
+      gap: 25px;
+    }
+
+    .timeline-item {
+      background: linear-gradient(180deg,#101010,#080808);
+      border: 1px solid rgba(255,215,0,0.12);
+      background: #0c0c0c;
+      padding: 30px;
+      border-left: 5px solid #d4a017;
+      border-radius: 20px;
+    }
+
+    .timeline-item h5 {
+      color: #d4a017;
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+
+    .timeline-item p {
+      color: #ccc;
+      line-height: 1.8;
+    }
+
+    .cta {
+      background: linear-gradient(135deg, #d4a017, #f1cf67);
+      color: black;
+      text-align: center;
+      border-radius: 30px;
+      padding: 70px 40px;
+    }
+
+    .cta h3 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    .cta p {
+      max-width: 850px;
+      margin: auto;
+      line-height: 1.8;
+      font-size: 1.1rem;
+      margin-bottom: 35px;
+      font-weight: 500;
+    }
+
+    footer {
+      padding: 35px;
+      text-align: center;
+      background: #000;
+      border-top: 1px solid rgba(255,215,0,0.15);
+    }
+
+    footer p {
+      color: #aaa;
+      line-height: 1.8;
+    }
+
+    .floating-blur {
+      position: absolute;
+      width: 300px;
+      height: 300px;
+      background: rgba(212,160,23,0.12);
+      filter: blur(90px);
+      border-radius: 50%;
+      top: 0;
+      right: 0;
+      z-index: 0;
+    }
+
+    .hero-content,
+    .cards,
+    .comparison,
+    .timeline {
+      position: relative;
+      z-index: 2;
+    }
+
+    .mini-badge {
+      display: inline-block;
+      padding: 10px 18px;
+      border: 1px solid rgba(255,215,0,0.2);
+      border-radius: 999px;
+      margin-bottom: 20px;
+      color: #d4a017;
+      font-size: 0.85rem;
+      background: rgba(255,215,0,0.05);
+    }
+
+    @media(max-width: 768px){
+      .hero h2 {
+        font-size: 2.5rem;
+      }
+
+      nav {
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .menu a {
+        margin: 0 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">
+      <img src="C:\Users\Stephanie\Downloads\ChatGPT Image 12_05_2026, 13_16_16.png" alt="Credibilita Logo">
+      <h1>CREDIBILITA</h1>
+    </div>
+
+    <div class="menu">
+      <a href="#credito">Crédito Inteligente</a>
+      <a href="#fgts">FGTS</a>
+      <a href="#guia">Guia</a>
+      <a href="#contato">Contato</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="floating-blur"></div>
+  <div class="hero-content">
+    <div class="mini-badge">GUIA FINANCEIRO • FGTS • CONSIGNADO</div>
+    <h2>Seu FGTS pode estar sendo usado da forma errada.</h2>
+    <p>
+      Aprenda a diferença entre crédito novo, refinanciamento e estratégias financeiras mais inteligentes para CLT, aposentados e pensionistas.
+    </p>
+    <a href="#guia" class="btn">Entender Agora</a>
+  </div>
+</section>
+
+<section id="guia">
+  <div class="title">
+    <h3>Guia Financeiro Inteligente</h3>
+    <p>
+      Muita gente acaba pegando empréstimos errados ou usando o FGTS sem estratégia. O resultado? Mais juros, menos dinheiro disponível e parcelas desnecessárias.
+    </p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <h4>O erro mais comum</h4>
+      <p>
+        Utilizar o FGTS imediatamente sem analisar se um refinanciamento ou consignado teria custo menor.
+      </p>
+    </div>
+
+    <div class="card">
+      <h4>O que poucas pessoas sabem</h4>
+      <p>
+        Em muitos casos, reorganizar contratos pode liberar dinheiro sem consumir totalmente seu saldo do FGTS.
+      </p>
+    </div>
+
+    <div class="card">
+      <h4>Como evitar prejuízos</h4>
+      <p>
+        Comparando taxas, prazo, parcelas e impacto futuro antes de fechar qualquer contrato.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="credito">
+  <div class="title">
+    <h3>Qual a Diferença Entre Crédito Novo e Refinanciamento?
+    <p>
+      Entender a diferença entre crédito novo e refinanciamento pode fazer você economizar muito dinheiro e evitar desperdício do seu FGTS.
+    </p>
+  </div>
+
+  <div class="comparison">
+    <div class="box">
+      <h4>Crédito Novo</h4>
+      <ul>
+        <li>Você faz um contrato totalmente novo.</li>
+        <li>Ideal para quem ainda possui margem disponível.</li>
+        <li>Pode liberar valores maiores dependendo da renda.</li>
+        <li>Parcelas iniciam do zero com novo prazo.</li>
+        <li>Ótima opção para organizar dívidas ou investir.</li>
+      </ul>
+    </div>
+
+    <div class="box">
+      <h4>Refinanciamento</h4>
+      <ul>
+        <li>Reaproveita um contrato já existente.</li>
+        <li>Você recebe um valor extra sem criar novo desconto.</li>
+        <li>Parcelas podem ficar menores.</li>
+        <li>Excelente para quem já tem consignado ativo.</li>
+        <li>Ajuda a reorganizar as finanças sem aumentar tanto o comprometimento.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="fgts">
+<div style="background:#111;padding:25px;border-radius:20px;border:1px solid rgba(255,215,0,0.15);margin-bottom:40px;">
+<h4 style="color:#d4a017;font-size:1.6rem;margin-bottom:15px;">⚠ Atenção antes de usar seu FGTS</h4>
+<p style="color:#ccc;line-height:1.9;">
+Muitas pessoas acabam comprometendo seu saldo do FGTS sem necessidade. Antes de antecipar ou sacar valores, é importante analisar se existe uma opção com juros menores, parcelas mais leves ou reorganização financeira mais inteligente.
+</p>
+</div>
+  <div class="title">
+    <h3>O Que Mudou no FGTS?
+    <p>
+      Com as novas mudanças no FGTS e crédito para CLT, entender a melhor estratégia financeira ficou ainda mais importante.
+    </p>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <h5>Antes da atualização</h5>
+      <p>
+        Muitas pessoas utilizavam o FGTS sem planejamento, pegando empréstimos caros ou antecipando valores sem entender os impactos futuros.
+      </p>
+    </div>
+
+    <div class="timeline-item">
+      <h5>Depois da atualização</h5>
+      <p>
+        Com as novas regras e opções de crédito para trabalhadores CLT, surgiram oportunidades mais vantajosas para conseguir dinheiro com taxas menores e maior organização financeira.
+      </p>
+    </div>
+
+    <div class="timeline-item">
+      <h5>Como evitar desperdício do FGTS</h5>
+      <p>
+        O segredo está em escolher a operação certa. Muitas vezes, um refinanciamento inteligente ou consignado CLT pode ser muito mais vantajoso do que usar todo o saldo do FGTS de forma impulsiva.
+      </p>
+    </div>
+
+    <div class="timeline-item">
+      <h5>Como a Credibilita ajuda</h5>
+      <p>
+        Nossa equipe analisa sua situação e mostra qual opção realmente vale a pena: saque, antecipação, refinanciamento ou crédito novo. Tudo com transparência e foco no seu benefício.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="calculadora" style="padding-top:20px;">
+  <div class="title">
+    <h3>Sinais de que você pode estar pagando caro</h3>
+    <p>
+      Se você se identifica com algum dos pontos abaixo, talvez exista uma opção financeira melhor para o seu caso.
+    </p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <h4>Parcelas muito altas</h4>
+      <p>
+        Se a parcela está apertando seu orçamento, talvez um refinanciamento reduza o impacto mensal.
+      </p>
+    </div>
+
+    <div class="card">
+      <h4>Usou todo o FGTS</h4>
+      <p>
+        Muitas pessoas usam 100% do saldo sem necessidade e perdem uma reserva importante.
+      </p>
+    </div>
+
+    <div class="card">
+      <h4>Contratos antigos</h4>
+      <p>
+        Contratos antigos podem ter taxas maiores do que as disponíveis atualmente.
+      </p>
+    </div>
+
+    <div class="card">
+      <h4>Vários empréstimos</h4>
+      <p>
+        Reorganizar contratos pode ajudar a reduzir juros e facilitar o controle financeiro.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:20px;">
+  <div class="title">
+    <h3>Dicas Financeiras Inteligentes</h3>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline-item">
+      <h5>Evite pegar dinheiro no impulso</h5>
+      <p>
+        Compare sempre taxas, parcelas e o valor total pago no final do contrato.
+      </p>
+    </div>
+
+    <div class="timeline-item">
+      <h5>Reserve parte do FGTS</h5>
+      <p>
+        O FGTS pode ser importante em emergências ou mudanças profissionais futuras.
+      </p>
+    </div>
+
+    <div class="timeline-item">
+      <h5>Analise o custo total</h5>
+      <p>
+        Nem sempre a parcela menor significa economia. O ideal é avaliar o valor final pago.
+      </p>
+    </div>
+
+    <div class="timeline-item">
+      <h5>Faça revisões financeiras</h5>
+      <p>
+        Rever contratos periodicamente pode gerar economia e liberar margem.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="vantagens">
+  <div class="title">
+    <h3>O Que Vale Mais a Pena?</h3>
+    <p>
+      Cada situação financeira exige uma estratégia diferente. O segredo não é apenas pegar dinheiro rápido, mas escolher a opção que faz você pagar menos no futuro.
+    </p>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <h4>Quando o refinanciamento vale mais</h4>
+      <p>
+        Ideal para quem já possui contrato ativo e quer reduzir impacto financeiro ou liberar troco.
+      </p>
+    </div>
+
+    <div class="card">
+      <h4>Quando o crédito novo é melhor</h4>
+      <p>
+        Melhor para quem ainda possui margem e precisa de valores maiores com prazo maior.
+      </p>
+    </div>
+
+    <div class="card">
+      <h4>Quando evitar usar FGTS</h4>
+      <p>
+        Se existir uma linha de crédito mais barata ou uma reorganização financeira mais vantajosa.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contato">
+  <h3>Fale com a Credibilita</h3>
+  <p>
+    Descubra agora qual é a melhor solução financeira para você. Nossa equipe está pronta para ajudar com crédito inteligente, consignado e estratégias financeiras seguras.
+  </p>
+
+  <a href="wa.me/5519981453639" class="btn">Chamar no WhatsApp</a>
+</section>
+
+<section style="padding-top:20px;">
+  <div class="title">
+    <h3>Perguntas Frequentes</h3>
+  </div>
+
+  <div class="cards">
+    <div class="card">
+      <h4>Refinanciamento suja o nome?</h4>
+      <p>
+        Não. Refinanciamento é uma reorganização do contrato já existente.
+      </p>
+    </div>
+
+    <div class="card">
+      <h4>Posso ter consignado e FGTS?</h4>
+      <p>
+        Sim. Dependendo do perfil, é possível combinar estratégias financeiras.
+      </p>
+    </div>
+
+    <div class="card">
+      <h4>Vale a pena antecipar FGTS?</h4>
+      <p>
+        Depende do objetivo. Em alguns casos existem opções mais vantajosas.
+      </p>
+    </div>
+
+    <div class="card">
+      <h4>CLT pode fazer consignado?</h4>
+      <p>
+        Sim. Atualmente existem modalidades específicas para trabalhadores CLT.
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>
+    © 2026 Credibilita - Faça as melhores escolhas financeiras.<br>
+    Crédito com transparência, estratégia e segurança.
+  </p>
+</footer>
+
+</body>
+</html>
